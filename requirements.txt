@@ -1,0 +1,12 @@
+# Install required packages (run once)
+langchain==0.1.16 
+faiss-cpu 
+sentence-transformers 
+pypdf 
+huggingface_hub 
+transformers  
+hf_xet 
+endee 
+endee-langchain
+google-generativeai
+google

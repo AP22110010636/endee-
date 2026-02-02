@@ -1,0 +1,25 @@
+contexts for main charcters in harry potter 
+Content: Harry	Potter	characters,	names	and	related	indicia	are	trademarks	of	and	©	Warner	Bros.	Ent.
+Harry	Potter	Publishing	Rights	©	J.K.	Rowling.
+This	digital	edition	first	published	by	Pottermore	Limited	in	2015
+Published	in	print	in	the	U.S.A.	by	Arthur	A.	Levine	Books,	an	imprint	of	Scholastic	Inc.
+Metadata: {'source': './hp.txt'}
+Score: 0.6406713128089905
+----
+Content: Text	copyright	©	2007	by	J.K.	Rowling.
+Cover	illustration	by	Olly	Moss	©	Pottermore	Limited	2015
+Interior	illustrations	by	Mary	GrandPré	©	2007	by	Warner	Bros.
+Harry	Potter	characters,	names	and	related	indicia	are	trademarks	of	and	©	Warner	Bros.	Ent.
+Harry	Potter	Publishing	Rights	©	J.K.	Rowling.
+Metadata: {'source': './hp.txt'}
+Score: 0.6237913370132446
+----
+Content: Harry	Potter	and	the	Half-Blood	Prince
+Harry	Potter	and	the	Deathly	Hallows	
+F
+...
+Metadata: {'source': './hp.txt'}
+Score: 0.5905237197875977
+----
+[(Document(page_content='Harry\tPotter\tcharacters,\tnames\tand\trelated\tindicia\tare\ttrademarks\tof\tand\t©\tWarner\tBros.\tEnt.\nHarry\tPotter\tPublishing\tRights\t©\tJ.K.\tRowling.\nThis\tdigital\tedition\tfirst\tpublished\tby\tPottermore\tLimited\tin\t2015\nPublished\tin\tprint\tin\tthe\tU.S.A.\tby\tArthur\tA.\tLevine\tBooks,\tan\timprint\tof\tScholastic\tInc.', metadata={'source': './hp.txt'}), 0.6406713128089905), (Document(page_content='Harry\tPotter\tcharacters,\tnames\tand\trelated\tindicia\tare\ttrademarks\tof\tand\t©\tWarner\tBros.\tEnt.\nHarry\tPotter\tPublishing\tRights\t©\tJ.K.\tRowling.\nThis\tdigital\tedition\tfirst\tpublished\tby\tPottermore\tLimited\tin\t2015\nPublished\tin\tprint\tin\tthe\tU.S.A.\tby\tArthur\tA.\tLevine\tBooks,\tan\timprint\tof\tScholastic\tInc.', metadata={'source': './hp.txt'}), 0.6406713128089905), (Document(page_content='Text\tcopyright\t©\t2007\tby\tJ.K.\tRowling.\nCover\tillustration\tby\tOlly\tMoss\t©\tPottermore\tLimited\t2015\nInterior\tillustrations\tby\tMary\tGrandPré\t©\t2007\tby\tWarner\tBros.\nHarry\tPotter\tcharacters,\tnames\tand\trelated\tindicia\tare\ttrademarks\tof\tand\t©\tWarner\tBros.\tEnt.\nHarry\tPotter\tPublishing\tRights\t©\tJ.K.\tRowling.', metadata={'source': './hp.txt'}), 0.6237913370132446), (Document(page_content='Harry\tPotter\tand\tthe\tHalf-Blood\tPrince\nHarry\tPotter\tand\tthe\tDeathly\tHallows\t\nF\nOR\n\tJ\nESSICA\n,\t\nWHO\tLOVES\tSTORIES\n,\nFOR\n\tA\nNNE\n,\t\nWHO\tLOVED\tTHEM\tTOO\n;\nAND\tFOR\n\tD\nI\n,\t\nWHO\tHEARD\tTHIS\tONE\tFIRST\n.\t\nCONTENTS\nONE\nThe\tBoy\tWho\tLived\nTWO\nThe\tVanishing\tGlass\nTHREE\nThe\tLetters\tfrom\tNo\tOne\nFOUR', metadata={'source': './hp.txt'}), 0.598583996295929), (Document(page_content='Harry\tPotter\tand\tthe\tChamber\tof\tSecrets\nHarry\tPotter\tand\tthe\tPrisoner\tof\tAzkaban\nHarry\tPotter\tand\tthe\tGoblet\tof\tFire\nHarry\tPotter\tand\tthe\tOrder\tof\tthe\tPhoenix\nHarry\tPotter\tand\tthe\tHalf-Blood\tPrince\nHarry\tPotter\tand\tthe\tDeathly\tHallows\t\nF\nOR\n\tJ\nESSICA\n,\t\nWHO\tLOVES\tSTORIES\n,\nFOR\n\tA\nNNE\n,', metadata={'source': './hp.txt'}), 0.5905237197875977)]
+Output is truncated. View as a scrollable element or open in a text editor. Adjust cell output settings...
